@@ -1,0 +1,13 @@
+command :
+
+sudo apt install openssh-client
+sudo apt install telnet
+
+
+ssh user@192.268.10.1
+
+telnet 192.168.1.50 23
+
+
+
+

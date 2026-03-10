@@ -1,0 +1,10 @@
+sudo apt install vsftpd
+sudo systemctl start vsftpd 
+ip a
+
+
+Output command 
+ftp 192.168.1.25
+put file.txt
+get file.txt
+

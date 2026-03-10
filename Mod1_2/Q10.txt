@@ -1,0 +1,9 @@
+DORA
+D-discover
+O-Offer
+R-Request
+A-Acknowledge
+
+
+
+

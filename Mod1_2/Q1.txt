@@ -1,0 +1,10 @@
+sudo apt install openssh-server
+sudo systemctl start ssh
+ip a
+
+
+#output command
+
+scp folder_name username@destinationip:/path/
+
+

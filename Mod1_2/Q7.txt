@@ -1,0 +1,18 @@
+command :
+ip route
+Shows the gateway
+ping 10.0.2.0 (Used to check the reachability)
+output:
+
+
+
+
+
+default via 10.0.2.2 dev enp0s3 proto dhcp metric 100 
+10.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 100 
+169.254.0.0/16 dev enp0s3 scope link metric 1000 
+
+
+
+
+

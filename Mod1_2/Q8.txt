@@ -1,0 +1,27 @@
+command: 
+ifconfig
+
+iwconfig (Used for wireless interface)
+output:
+
+
+enp0s3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.0.2.15  netmask 255.255.255.0  broadcast 10.0.2.255
+        inet6 fd17:625c:f037:2:dce2:4044:e7ca:335b  prefixlen 64  scopeid 0x0<global>
+        inet6 fd17:625c:f037:2:8ff7:e7af:84d7:1701  prefixlen 64  scopeid 0x0<global>
+        inet6 fe80::fa6e:4b79:677c:ed45  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:b1:4c:da  txqueuelen 1000  (Ethernet)
+        RX packets 223  bytes 25196 (25.1 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 324  bytes 35055 (35.0 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 209  bytes 16103 (16.1 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 209  bytes 16103 (16.1 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
