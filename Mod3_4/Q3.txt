@@ -1,0 +1,31 @@
+Command :
+Static IP:
+sudo ifconfig enp0s3 192.168.1.10 netmask 255.255.255.0 up
+
+Modify MAC:
+sudo ifconfig enp0s3 down
+sudo ifconfig hw ether 00:11:22:33:44:55
+
+
+Output:
+
+enp0s3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.0.2.16  netmask 255.255.255.0  broadcast 10.0.2.255
+        inet6 fd17:625c:f037:2:8ff7:e7af:84d7:1701  prefixlen 64  scopeid 0x0<global>
+        inet6 fd17:625c:f037:2:e0f8:c24d:5651:b4bf  prefixlen 64  scopeid 0x0<global>
+        inet6 fe80::fa6e:4b79:677c:ed45  prefixlen 64  scopeid 0x20<link>
+        ether 00:11:22:33:44:55  txqueuelen 1000  (Ethernet)
+        RX packets 472381  bytes 653917271 (653.9 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 72490  bytes 8370576 (8.3 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 7307  bytes 789727 (789.7 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 7307  bytes 789727 (789.7 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
