@@ -1,0 +1,17 @@
+
+Command:
+
+sudo ip addr flush dev enp03s
+
+sudo ip addr add 10.20.2.15/24 dev enp03s
+
+sudo ip route add default via 10.0.2.2
+
+
+sudo nano /ect/resolv.conf
+
+nameserver = 8.8.8.8
+
+
+
+

@@ -1,0 +1,54 @@
+Step 1:
+configure ip of two system :
+pc1 :
+	IP:192.168.1.2
+	subnet:255.255.255.0
+	gateway:192.168.1.1
+pc2:
+	IP:10.0.0.2
+	subnet:255.255.255.0
+	gateway:10.0.0.1
+
+Step 2:
+
+open router cli:
+
+show ip interface brief
+enable
+configure terminal
+
+
+Step 3:
+
+interface gig0/0
+ip address 192.168.1.1 255.255.255.0
+no shutdown
+
+interface gig0/1
+ip address 10.0.0.1 255.255.255.0
+no shutdown
+
+
+Step 4:
+
+interface gig0/0
+ip nat inside
+
+interface gig0/1
+ip nat outside
+
+Step 5:
+
+access-list 1 permit 192.168.1.0 0.0.0.255
+
+ip nat inside source list 1 interface gig0/1 overload
+
+
+Step 6:
+show ip nat translations
+
+
+
+
+
+

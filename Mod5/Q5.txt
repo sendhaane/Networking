@@ -1,0 +1,12 @@
+
+
+Calculation :
+ip = 192.168.1.0/24
+
+Borrow 2 bits from remaining 8 host bit:
+2^2=4 Subnet
+
+6 Host bits
+
+2^6=64-2
+usable bit = 62 in each subnet
