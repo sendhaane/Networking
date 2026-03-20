@@ -1,0 +1,59 @@
+
+Step 1:
+ 
+pc1:
+IP: 192.168.1.2
+Mask: 255.255.255.0
+Gateway: 192.168.1.1
+
+
+
+pc2:
+IP: 192.168.2.2
+Mask: 255.255.255.0
+Gateway: 192.168.2.1
+
+Step 2:
+
+R1:
+enable
+configure terminal
+
+interface gigabitethernet0/0
+ip address 192.168.1.1 255.255.255.0
+no shutdown
+
+interface gigbitethernet0/1
+ip address 10.0.0.1 255.255.255.0
+no shutdown
+
+R2:
+
+enable
+configure terminal
+
+interface gig0/0
+ip address 192.168.1.1 255.255.255.0
+no shutdown
+
+interface gig0/1
+ip address 10.0.0.1 255.255.255.0
+no shutdown
+
+
+Step 3:
+R1:
+ip route 192.168.2.0 255.255.255.0 10.0.0.2
+
+R2:
+ip route 192.168.1.0 255.255.255.0 10.0.0.1
+
+
+Step 4:
+ping 192.168.2.2
+tracert 192.168.2.2
+
+
+
+
+

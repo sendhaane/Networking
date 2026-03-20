@@ -1,0 +1,42 @@
+
+Step 1:
+
+pc1:
+Configure the ip
+
+Step 2:
+R1:
+enable
+configure terminal
+
+interface gig0/0
+ip address 192.168.1.1 255.255.255.0
+no shutdown
+
+interface gig0/1
+ip address 10.0.0.1 255.255.255.0
+no shutdown
+
+Step 3:
+interface gig0/0
+ip nat inside
+
+interface gig0/1
+ip nat outside
+
+
+Step 4:
+
+access-list 1 permit 192.168.1.0 0.0.0.255
+
+Enable nat:
+ip nat inside source list 1 interface gigabitethernet0/1 overload
+
+
+
+Verify:
+ping 10.0.0.2
+
+show ip nat translations
+
+

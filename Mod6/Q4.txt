@@ -1,0 +1,13 @@
+
+Given IPs:
+192.168.10.5
+172.20.15.1
+8.8.8.8
+
+1: This falls under class c and it is a private IP
+
+2: This falls under class b and it is a private IP
+
+3: This falls under class a and it is a public IP
+
+NAT convert private IP to public IP
