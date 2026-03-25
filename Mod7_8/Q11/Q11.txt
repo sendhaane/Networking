@@ -1,0 +1,42 @@
+command:
+Router:
+enable
+configure terminal
+interface giga 0/0
+no shutdown
+
+switch:
+enable
+configure terminal
+vlan 10
+name data
+vlan 20 
+name voice
+
+interface fast 0/1
+switchport mode access
+switchport access vlan 10
+
+interfcae fast 0/2
+switchport mode access
+switchport access vlan 20
+
+interface giga 0/1
+no shutdown
+
+Pc1:192.168.10.254 255.255.255.0 192.168.10.1
+server: 192.168.10.254 255.255.255.0 192.168.20.1
+
+
+Router:
+access-list 110 deny icmp host 192.168.10.254 host 192.168.20.254
+access-list 110 permit tcp host 192.168.10.254 host 192.168.20.254
+access-list 110 permit ip any any
+
+
+interface gigabit 0/0.10
+ip access-list 110 in
+exit
+
+
+

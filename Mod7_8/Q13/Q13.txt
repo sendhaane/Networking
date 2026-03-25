@@ -1,0 +1,14 @@
+Router:
+enable
+configure terminal
+
+access-list 103 deny tcp host 192.168.10.254 host 192.168.20.254
+
+access-list 103 permit ip any any
+
+interface gigabit 0/0.10
+ip access-group 103 in 
+exit
+
+
+

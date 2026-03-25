@@ -1,0 +1,43 @@
+
+Switch:
+
+enable 
+configure terminal
+vlan 10
+name sen
+vlan 20
+name park
+exit
+
+interface fa 0/0
+switchport momde access
+switchport access vlan 10
+
+interface fa 0/1
+switchport mode access
+switchport access vlan 20
+
+interface gigabit 0/1
+shitchport mode trunk
+no shutdown
+
+Router:
+enable
+configure terminal
+
+interfavce gigabit 0/1
+no shutdown
+exit
+
+#subinterface
+
+interface gigabit 0/0.10
+encapsulate dot1Q 10
+ip address 192.168.10.1 255.255.255.0
+exit
+
+interface gigabit 0/0.20
+encapsulate dot1Q 20
+ip address 192.168.20.1 255.255.255.0
+exit
+

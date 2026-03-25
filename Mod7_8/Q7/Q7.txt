@@ -1,0 +1,33 @@
+
+Command:
+Switch 1:
+
+enable
+configure terminal
+
+vlan 99 
+name management 
+
+interface vlan 99
+ip address 192.168.99.10 255.255.255.0
+no shutdown
+exit 
+
+enable password cisco
+line vty 0 15
+password cisco
+login 
+transport input terminal
+exit
+
+
+Step 2:
+pc1:192.1681.99.5
+
+interface fastethernet 0/10
+switchport mode access
+switchport access vlan 99
+
+ping 192.168.99.10
+telnet 192.168.99.10
+

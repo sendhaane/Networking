@@ -1,0 +1,30 @@
+Switch 1:
+
+enable
+configure terminal
+
+vlan 99
+name NATIVE_MANAGMENT
+
+interace gigabitethernet 0/1
+switchport mode trunk
+switchport trunk native vlan 99
+
+Switch 2:
+enable
+configure terminal
+
+vlan 99
+name NATIVE_MANAGEMENT
+
+
+
+Resolve:
+
+switch 2:
+
+interface gigabitethernet 0/1
+switchport mode trunk
+switchport trunk native vlan 99
+
+

@@ -1,0 +1,23 @@
+
+
+switch 1:
+
+enabel 
+configure
+vlan 10
+name Data_vlan
+
+vlan 20
+name voice_vlan
+
+interface fastethernet 0/1
+switchpot mode access
+switchport access vlan 10
+switchport voice vlan 20
+spanning-tree portfast
+
+output:
+
+show vlan brief
+
+

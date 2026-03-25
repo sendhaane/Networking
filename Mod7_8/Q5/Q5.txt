@@ -1,0 +1,37 @@
+
+configure:
+
+Pc0 : 192.168.10.1
+Pc1 : 192.168.20.1
+
+Pc2 : 192.168.10.2
+Pc3 : 192.168.20.2
+
+Switch cli:
+# Enter Configuration Mode
+enable
+configure terminal
+
+# Create the VLANs
+vlan 10
+ name Sales
+vlan 20
+ name Marketing
+exit
+
+# Assign Ports to VLANs
+interface FastEthernet 0/1
+ switchport mode access
+ switchport access vlan 10
+
+interface FastEthernet 0/2
+ switchport mode access
+ switchport access vlan 20
+
+Trunk port:
+
+interface GigabitEthernet 0/1
+switchport mode trunk
+
+
+
